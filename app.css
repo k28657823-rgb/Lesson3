@@ -1,0 +1,28 @@
+.txt{
+    line-height: 30px;
+    text-decoration: line-through;
+    text-decoration: underline;
+    font-style: italic;
+    letter-spacing: 0.32px;
+    text-shadow: 1px, 1px, 4px, rgb(129, 33, 86);
+    border-right: 5px solid red;
+    border-left: 5px solid #000;
+    border-top: 5px solid green;
+    border-bottom: 5px solid yellow;
+
+}
+
+.block {
+    width: 300px;
+    height: 100%;
+    color: red;
+    background-color: pink;
+}
+
+.block2 {
+    width: 1200px;
+    height: 600px;
+    border: 5px solid red;
+    background: url(/Lesson3/images.jpg) no-repeat center/cover;
+
+}
